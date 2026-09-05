@@ -18,25 +18,19 @@ Official implementation of **Deep Delta Learning Firewall (DDL-FW)** for anomaly
 
 Industrial control systems (ICS) and cyber-physical systems continuously process multivariate sensor streams. False Data Injection Attacks (FDIA) can manipulate sensor measurements while remaining statistically plausible, allowing corrupted information to propagate through a learning system.
 
-**DDL-FW** addresses this problem by embedding the detection mechanism inside the model's residual dynamics. Instead of relying on a conventional additive residual update,
+DDL-FW addresses this problem by embedding the detection mechanism inside the model's residual dynamics. Instead of relying on a conventional additive residual update,
 
-\[
-X_{l+1}=X_l+F_l(X_l),
-\]
+`X_(l+1) = X_l + F_l(X_l)`
 
-DDL-FW uses the Deep Delta Learning rewrite rule
+DDL-FW uses the Deep Delta Learning rewrite rule,
 
-\[
-X_{l+1}=X_l+\beta_l k_l\left(v_l^\top-k_l^\top X_l\right).
-\]
+`X_(l+1) = X_l + beta_l k_l (v_l^T - k_l^T X_l)`
 
 The residual mismatch is accumulated across layers to produce an intrinsic anomaly score:
 
-\[
-\mathcal{A}=\sum_{l=1}^{L}\left\|v_l^\top-k_l^\top X_l\right\|_2.
-\]
+`A = sum_(l=1)^L ||v_l^T - k_l^T X_l||_2`
 
-The model is trained **only on clean operational data**. A threshold is calibrated from the clean validation distribution, making the approach attack-agnostic during training.
+The model is trained only on clean operational data. A threshold is calibrated from the clean validation distribution, making the approach attack-agnostic during training.
 
 ## Key Results
 
