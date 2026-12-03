@@ -10,7 +10,9 @@
 
 Official implementation of **Deep Delta Learning Firewall (DDL-FW)** for anomaly detection and intrinsic defense in **industrial cyber-physical systems (CPS)**. The method integrates anomaly rejection directly into residual-state updates using **Deep Delta Learning (DDL)**, avoiding a separate post-hoc detector.
 
-> **Research Paper:** *Intrinsic Neural Firewalls for Cyber-Physical Systems: Robust Anomaly Rejection via Deep Delta Residual Overwrites*
+> **Research Paper:** *Intrinsic Neural Firewalls for Cyber-Physical Systems: Robust Anomaly Rejection via Deep Delta Residual Overwrites*<br>
+> **Authors:** R. Das, Latchan Chhetri, Aman Kumar, Palash Ghosal<br>
+> **Venue:** Submitted to *International Conference on Web 6.0 and Industry 6.0 (WIN 6.0)*, 2026, Springer
 
 ---
 
